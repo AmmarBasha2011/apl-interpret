@@ -42,17 +42,6 @@ INTERPRET_FUNCS = {
     "تفسير_فيسوال_بلوت_ملي_رتّب_خذ": "interpret.visual.plot.mli_sort_take",
     "تفسير_فيسوال_بلوت_يس_مولتيكلاس_جلوبال_بيانات_قاموس": "interpret.visual.plot.is_multiclass_global_data_dict",
     "تفسير_فيسوال_بلوت_يس_مولتيكلاس_لوكال_بيانات_قاموس": "interpret.visual.plot.is_multiclass_local_data_dict",
-    "تفسير_فيسوال_داشبورد_اب_رونير": "interpret.visual.dashboard.AppRunner",
-    "تفسير_فيسوال_داشبورد_اب_رونير_إيقاف": "interpret.visual.dashboard.AppRunner.stop",
-    "تفسير_فيسوال_داشبورد_اب_رونير_بدء": "interpret.visual.dashboard.AppRunner.start",
-    "تفسير_فيسوال_داشبورد_اب_رونير_بينج": "interpret.visual.dashboard.AppRunner.ping",
-    "تفسير_فيسوال_داشبورد_اب_رونير_ديسبلي": "interpret.visual.dashboard.AppRunner.display",
-    "تفسير_فيسوال_داشبورد_اب_رونير_ديسبلي_لينك": "interpret.visual.dashboard.AppRunner.display_link",
-    "تفسير_فيسوال_داشبورد_اب_رونير_ريجيستير": "interpret.visual.dashboard.AppRunner.register",
-    "تفسير_فيسوال_داشبورد_اب_رونير_ستاتوس": "interpret.visual.dashboard.AppRunner.status",
-    "تفسير_فيسوال_داشبورد_ديسباتشير_اب": "interpret.visual.dashboard.DispatcherApp",
-    "تفسير_فيسوال_داشبورد_ديسباتشير_اب_ريجيستير": "interpret.visual.dashboard.DispatcherApp.register",
-    "تفسير_فيسوال_داشبورد_ديسباتشير_اب_وبج_يد": "interpret.visual.dashboard.DispatcherApp.obj_id",
     "تفسير_يكست_يكسامبليس_يكسامبل_بلاكبوكس_يكسبلينير": "interpret.ext.examples.ExampleBlackboxExplainer",
     "تفسير_يكست_يكسامبليس_يكسامبل_بلاكبوكس_يكسبلينير_يكسبلين_لوكال": "interpret.ext.examples.ExampleBlackboxExplainer.explain_local",
     "تفسير_يكست_يكسامبليس_يكسامبل_بيانات_يكسبلينير": "interpret.ext.examples.ExampleDataExplainer",
@@ -88,7 +77,7 @@ INTERPRET_CONSTS = {
     "تفسير_يكست_يكستينسيون_جلاسبوكس_يكستينسيون_KEY": "interpret.ext.extension.GLASSBOX_EXTENSION_KEY",
 }
 
-IMPORT_MODULES = ['interpret', 'interpret.api.base', 'interpret.api.templates', 'interpret.develop', 'interpret.ext.blackbox', 'interpret.ext.data', 'interpret.ext.examples', 'interpret.ext.extension', 'interpret.ext.extension_utils', 'interpret.ext.glassbox', 'interpret.ext.greybox', 'interpret.ext.perf', 'interpret.ext.provider', 'interpret.visual.dashboard', 'interpret.visual.plot']
+IMPORT_MODULES = ['interpret', 'interpret.api.base', 'interpret.api.templates', 'interpret.develop', 'interpret.ext.blackbox', 'interpret.ext.data', 'interpret.ext.examples', 'interpret.ext.extension', 'interpret.ext.extension_utils', 'interpret.ext.glassbox', 'interpret.ext.greybox', 'interpret.ext.perf', 'interpret.ext.provider', 'interpret.visual.plot']
 IMPORT_CHECK = r"(?<![\w.])(?:interpret)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
