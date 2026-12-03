@@ -24,7 +24,7 @@ pip install interpret
 
 ## الكلمات اللي بتضيفها
 
-**74 عنصراً عربياً** (الدوال: 62، الثوابت: 12).
+**63 عنصراً عربياً** (الدوال: 51، الثوابت: 12).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -61,17 +61,6 @@ pip install interpret
 | `تفسير_فيسوال_بلوت_ملي_رتّب_خذ` | `interpret.visual.plot.mli_sort_take` | دالة |
 | `تفسير_فيسوال_بلوت_يس_مولتيكلاس_جلوبال_بيانات_قاموس` | `interpret.visual.plot.is_multiclass_global_data_dict` | دالة |
 | `تفسير_فيسوال_بلوت_يس_مولتيكلاس_لوكال_بيانات_قاموس` | `interpret.visual.plot.is_multiclass_local_data_dict` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير` | `interpret.visual.dashboard.AppRunner` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير_إيقاف` | `interpret.visual.dashboard.AppRunner.stop` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير_بدء` | `interpret.visual.dashboard.AppRunner.start` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير_بينج` | `interpret.visual.dashboard.AppRunner.ping` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير_ديسبلي` | `interpret.visual.dashboard.AppRunner.display` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير_ديسبلي_لينك` | `interpret.visual.dashboard.AppRunner.display_link` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير_ريجيستير` | `interpret.visual.dashboard.AppRunner.register` | دالة |
-| `تفسير_فيسوال_داشبورد_اب_رونير_ستاتوس` | `interpret.visual.dashboard.AppRunner.status` | دالة |
-| `تفسير_فيسوال_داشبورد_ديسباتشير_اب` | `interpret.visual.dashboard.DispatcherApp` | دالة |
-| `تفسير_فيسوال_داشبورد_ديسباتشير_اب_ريجيستير` | `interpret.visual.dashboard.DispatcherApp.register` | دالة |
-| `تفسير_فيسوال_داشبورد_ديسباتشير_اب_وبج_يد` | `interpret.visual.dashboard.DispatcherApp.obj_id` | دالة |
 | `تفسير_يكست_يكسامبليس_يكسامبل_بلاكبوكس_يكسبلينير` | `interpret.ext.examples.ExampleBlackboxExplainer` | دالة |
 | `تفسير_يكست_يكسامبليس_يكسامبل_بلاكبوكس_يكسبلينير_يكسبلين_لوكال` | `interpret.ext.examples.ExampleBlackboxExplainer.explain_local` | دالة |
 | `تفسير_يكست_يكسامبليس_يكسامبل_بيانات_يكسبلينير` | `interpret.ext.examples.ExampleDataExplainer` | دالة |
