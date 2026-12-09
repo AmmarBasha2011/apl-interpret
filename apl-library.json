@@ -1,18 +1,19 @@
 {
-  "name": "interpret",
-  "version": "1.0.0",
-  "title": "مكتبة interpret للغة APL",
-  "description": "تفسير نماذج تعلم الآلة. كلمات عربية للغة APL تلف حزمة interpret.",
-  "entry": "interpret_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "interpret-core"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "interpret"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-interpret"
+ "name": "interpret",
+ "version": "1.0.0",
+ "title": "مكتبة interpret للغة APL",
+ "description": "تفسير نماذج تعلم الآلة. كلمات عربية للغة APL تلف حزمة interpret.",
+ "entry": "interpret_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "interpret-core"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "interpret"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-interpret",
+ "package": "interpret"
 }
